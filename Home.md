@@ -6,9 +6,9 @@ En esta wiki, encontrarás una descripción detallada del sistema, los módulos 
 
 ### Enlaces principales:
 
-   * Descripción del Sistema
-   * Módulos y Requerimientos Funcionales
-   * Atributos de Calidad
-   * Iteraciones de Desarrollo
-   * Arquitectura y Tecnologías
-   * Guía de Despliegue y Operación
+   * [Descripción del Sistema](https://github.com/MatiasLP98/tpespecial/wiki/Descripci%C3%B3n-del-Sistema)
+   * [Módulos y Requerimientos Funcionales](https://github.com/MatiasLP98/tpespecial/wiki/M%C3%B3dulos-y-Requerimientos-Funcionales)
+   * [Atributos de Calidad](https://github.com/MatiasLP98/tpespecial/wiki/Atributos-de-Calidad)
+   * [Iteraciones de Desarrollo](https://github.com/MatiasLP98/tpespecial/wiki/Iteraciones-de-Desarrollo)
+   * [Arquitectura y Tecnologías](https://github.com/MatiasLP98/tpespecial/wiki/Arquitectura-y-Tecnolog%C3%ADas)
+   * [Vistas del Sistema](https://github.com/MatiasLP98/tpespecial/wiki/Vistas-del-Sistema)
