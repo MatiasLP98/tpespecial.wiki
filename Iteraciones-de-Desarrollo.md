@@ -15,3 +15,11 @@
 ## Iteracion 4: Gestion de repartos y optimizacion de rutas
 - **Objetivo**: Sistema flexible que permita integrar nuevos algoritmos de optimización o servicios de terceros sin necesidad de grandes modificaciones.
 - **Resultados Esperados**: Diseñar el servicio de reparto y rutas como un sistema modular.
+
+## Iteracion 5: desarrollo de estadisticas e incidencias
+- **Objetivo**: migrar ambos módulos como microservicios independientes y conectarlos a sus propias bases de datos, utilizando colas de mensajes para sincronizar datos con otros servicios.
+- **Resultados esperados**: Realizar la migración de ambos componentes a microservicios de forma exitosa.
+
+## Iteracion 6: Implementacion de API Gateway
+- **Objetivo**: Implementar API Gateway para optimizar la comunicación entre los servicios y los clientes.
+- **Resultados esperados**: Incrementar la seguridad y robustez del sistema.
