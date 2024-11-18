@@ -1,6 +1,6 @@
 ## Diagrama de Arquitectura
 
- **pending ultima iteracion**
+![image](https://github.com/user-attachments/assets/7a68e279-cc09-4ac3-a124-a53199808f91)
 
 ## Alternativas de Despliegue
 
